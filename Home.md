@@ -1,9 +1,9 @@
 # @ENGINEERING EXPLORATION
  DIVISION
   
-name
+NAME
 
-|sl.no|name|DOB
+|SL.NO|NAME|DOB
 |--|--|--|
-|1|xyz|1988|
-|2| abc|2376|
+|1|XYZ|1988|
+|2|ABC|2376|
