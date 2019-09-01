@@ -1,1 +1,2 @@
-A
+## _NEED STATEMENT_
+A Canteen is planning to send its used cups to recycled plant. The cups needs to be crushed as to decrease the volume occupied during transportation. Design a low cost solution for the same
