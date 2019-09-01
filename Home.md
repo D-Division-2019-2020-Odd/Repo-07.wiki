@@ -1,6 +1,7 @@
-# ENGINEERING EXPLORATION
+
+# ****# ENGINEERING EXPLORATION****
 ## D-DIVISION ## TEAM-07
-### CUP CRUSHING
+
 ### NEED STATEMENT
 A Canteen is planning to send its used cups to a recycle plant. The cup needs to be crushed as to deceases the volume occupied by cup during the transportation.Design a low cost solution for this problem
 
