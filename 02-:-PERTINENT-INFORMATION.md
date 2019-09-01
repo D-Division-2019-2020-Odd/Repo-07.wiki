@@ -18,4 +18,7 @@ Suits for
 Pascal's laws is a principle infued mechanics given by Blaise Pascal that states that pressure change at any point in a confined incompressable fluid is transmitted througout the fluid such that the same changes occurs every where.
 ![PRINCIPLE](https://github.com/D-Division-2019-2020-Odd/Repo-07/blob/master/pascals%20law.jpg)
 
+### _01. SOURCES THAT HAS TO BE SEARCHED FOR_
+* Ideas from existing machine.
+1:- 
  
