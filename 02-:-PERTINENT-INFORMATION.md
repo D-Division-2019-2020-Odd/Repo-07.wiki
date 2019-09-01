@@ -12,4 +12,9 @@ Suits for
 ## _FEATURES_
 * Suitable for compressing pet cups, stryofoams etc.
 * The machine uses special hyraulic system  , most stable.
-* Safe & reliable. (the principle behind this machine is Pascal's law)  
+* Safe & reliable. (the principle behind this machine is Pascal's law).
+
+## _PRINCIPLE_
+Pascal's laws is a principle infued mechanics given by Blaise Pascal that states that pressure change at any point in a confined incompressable fluid is transmitted througout the fluid such that the same changes occurs every where.
+
+ 
