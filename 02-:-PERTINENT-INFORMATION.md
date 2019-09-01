@@ -17,9 +17,12 @@ Suits for
 ## _PRINCIPLE_
 Pascal's laws is a principle infued mechanics given by Blaise Pascal that states that pressure change at any point in a confined incompressable fluid is transmitted througout the fluid such that the same changes occurs every where.
 ![PRINCIPLE](https://github.com/D-Division-2019-2020-Odd/Repo-07/blob/master/pascals%20law.jpg)
+image 2.1
 
 ### _01. SOURCES THAT HAS TO BE SEARCHED FOR_
 * Ideas from existing machine.
 1:- 
 ![Hydraulic Cup Crusher](https://github.com/D-Division-2019-2020-Odd/Repo-07/blob/master/456.jpg)
- 
+image 2.2
+
+ A machine system of syringes, tubing, and three-way valves, you can build the Crusher, a mini version of a four-post hydraulic press similar to those found in manufacturing and testing facilities around the world.A fluid running through tubing and syringes, it easily crushes paper cups, and other items. Two tubes – one to take up the water and the other to return it – rest in a cup of water. Pumping the small syringe forces fluid through the tubes and to the four larger syringes, creating a lot of force from a little input.
