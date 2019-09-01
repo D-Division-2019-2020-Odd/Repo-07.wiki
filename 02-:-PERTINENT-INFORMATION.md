@@ -10,3 +10,6 @@ Suits for
 2:-stryofoam cups
 
 ## _FEATURES_
+* Suitable for compressing pet cups, stryofoams etc.
+* The machine uses special hyraulic system  , most stable.
+* Safe & reliable. (the principle behind this machine is Pascal's law)  
