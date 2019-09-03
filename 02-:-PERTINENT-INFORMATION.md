@@ -26,3 +26,8 @@ image 2.1
 image 2.2
 
  A machine system of syringes, tubing, and three-way valves, you can build the Crusher, a mini version of a four-post hydraulic press similar to those found in manufacturing and testing facilities around the world.A fluid running through tubing and syringes, it easily crushes paper cups, and other items. Two tubes – one to take up the water and the other to return it – rest in a cup of water. Pumping the small syringe forces fluid through the tubes and to the four larger syringes, creating a lot of force from a little input.
+
+
+we can do the machine in one more way
+
+[plastic bottle crushing machine (YOUTUBE)](https://www.youtube.com/watch?v=LuhZM5cP3VQ&list=PLcXdDcUrlOXhugGoAUYb15dkOIcunWS6o)
